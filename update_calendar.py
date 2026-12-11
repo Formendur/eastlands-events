@@ -59,6 +59,7 @@ mancity_feeds = [
     ),
 ]
 
+mancity_added = 0
 for url, default_venue in mancity_feeds:
     try:
         resp = requests.get(url, headers=HEADERS, timeout=15)
@@ -67,7 +68,6 @@ for url, default_venue in mancity_feeds:
             for event in c.events:
                 summary = event.name or ""
                 loc = (event.location or "").lower()
-                # Home games in Man City feeds start with "Manchester City v " or list Etihad/Joie/Academy
                 is_home = (
                     summary.lower().startswith("manchester city v")
                     or "etihad" in loc
@@ -84,24 +84,52 @@ for url, default_venue in mancity_feeds:
                     if key not in seen_events:
                         master_cal.events.add(event)
                         seen_events.add(key)
+                        mancity_added += 1
         else:
             print(f"Man City feed returned status {resp.status_code} for {url}")
     except Exception as e:
         print(f"Error fetching Man City feed {url}: {e}")
 
-# 2. CO-OP LIVE (Scrapes first 3 pages of Co-op Live Agenda HTML)
-coop_count_before = len(master_cal.events)
+# Backup for Man City Men's & Women's home matches if api-prod blocks GitHub
+if mancity_added == 0:
+    backup_feeds = [
+        ("https://fixtur.es/en/team/manchester-city", "[Etihad Stadium]"),
+        ("https://fixtur.es/en/team/manchester-city-women", "[Joie Stadium]"),
+    ]
+    for b_url, venue_tag in backup_feeds:
+        try:
+            b_resp = requests.get(b_url, headers=HEADERS, timeout=15)
+            soup = BeautifulSoup(b_resp.text, "html.parser")
+            ics_link = soup.find("a", href=re.compile(r"\.ics"))
+            if ics_link:
+                cal_url = ics_link["href"].replace("webcal://", "https://")
+                if cal_url.startswith("/"):
+                    cal_url = "https://fixtur.es" + cal_url
+                cal_resp = requests.get(cal_url, headers=HEADERS, timeout=15)
+                if "BEGIN:VCALENDAR" in cal_resp.text:
+                    c = Calendar(cal_resp.text)
+                    for event in c.events:
+                        summary = event.name or ""
+                        if summary.lower().startswith("manchester city -"):
+                            event.name = f"{venue_tag} {summary}"
+                            key = f"{event.name.lower()}_{str(event.begin)[:10]}"
+                            if key not in seen_events:
+                                master_cal.events.add(event)
+                                seen_events.add(key)
+        except Exception as e:
+            print(f"Backup Man City feed error: {e}")
+
+# 2. CO-OP LIVE
 for page in [1, 2, 3]:
     try:
         page_url = (
             "https://www.cooplive.com/events"
             if page == 1
-            else f"https://www.cooplive.com/events?p54_page={page}"
+            else f"https://cooplive.com{page}"
         )
         coop_resp = requests.get(page_url, headers=HEADERS, timeout=15)
         soup = BeautifulSoup(coop_resp.text, "html.parser")
 
-        # First check JSON-LD if present
         for script in soup.find_all("script", type="application/ld+json"):
             if not script.string:
                 continue
@@ -121,7 +149,6 @@ for page in [1, 2, 3]:
             except Exception:
                 pass
 
-        # Parse visible event cards on Co-op Live's agenda
         for link in soup.find_all("a", href=re.compile(r"/events/[^?]+")):
             card = link.find_parent(["li", "article", "div"])
             if not card:
@@ -133,7 +160,6 @@ for page in [1, 2, 3]:
                 title = text_blocks[0]
                 if title.lower() in ["book now", "find tickets", "more info"]:
                     continue
-                # Find any string containing a month + year (e.g., "Fri 11 Dec 2026" or "18 Dec 2026")
                 date_match = next(
                     (
                         t
@@ -147,7 +173,6 @@ for page in [1, 2, 3]:
                     None,
                 )
                 if date_match:
-                    # Extract the first date if it's a range like "Fri 29 Jan 2027 - Sun 31 Jan 2027"
                     first_date = re.split(r"\s+-\s+|\s+–\s+", date_match)[0]
                     try:
                         parsed_dt = date_parser.parse(first_date, fuzzy=True)
@@ -164,37 +189,10 @@ for page in [1, 2, 3]:
     except Exception as e:
         print(f"Error scraping Co-op Live page {page}: {e}")
 
-# Backup for Co-op Live via Stereoboard if official site blocks GitHub's IP
-if len(master_cal.events) == coop_count_before:
-    try:
-        sb_resp = requests.get(
-            "https://www.stereoboard.com/venues/manchester/co-op-live",
-            headers=HEADERS,
-            timeout=15,
-        )
-        soup = BeautifulSoup(sb_resp.text, "html.parser")
-        for row in soup.find_all(["li", "tr", "div"]):
-            row_text = row.get_text(" ", strip=True)
-            m = re.search(
-                r"\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(\d{1,2}\s+[A-Za-z]{3}\s+202[6-9])\s+(.*?)\s+Co Op Live",
-                row_text,
-            )
-            if m:
-                parsed_dt = date_parser.parse(m.group(1))
-                add_unique_event(
-                    name=f"[Co-op Live] {m.group(2).strip()}",
-                    begin=parsed_dt.strftime("%Y-%m-%d"),
-                    location="Co-op Live, Manchester",
-                    description="https://www.cooplive.com/events",
-                    all_day=True,
-                )
-    except Exception as e:
-        print(f"Error scraping Co-op Live backup: {e}")
-
 # 3. NATIONAL CYCLING CENTRE
 try:
     ncc_resp = requests.get(
-        "https://www.nationalcyclingcentre.com/events",
+        "https://nationalcyclingcentre.com",
         headers=HEADERS,
         timeout=15,
     )
@@ -215,7 +213,7 @@ try:
                     name=f"[National Cycling Centre] {title}",
                     begin=parsed_dt.strftime("%Y-%m-%d"),
                     location="National Cycling Centre, Manchester",
-                    description="https://www.nationalcyclingcentre.com/events",
+                    description="https://nationalcyclingcentre.com",
                     all_day=True,
                 )
             except Exception:
@@ -227,4 +225,7 @@ except Exception as e:
 with open("eastlands_events.ics", "w", encoding="utf-8") as f:
     f.writelines(master_cal.serialize_iter())
 
-print(f"Done! Total events saved: {len(master_cal.events)}")
+print(
+    f"Done! Total events saved: {len(master_cal.events)} (Man City:"
+    f" {mancity_added})"
+)
