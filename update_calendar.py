@@ -39,91 +39,72 @@ def add_unique_event(name, begin, location, description="", all_day=False):
         print(f"Skipping invalid event '{name}': {err}")
 
 
-# 1. MAN CITY FEEDS (Etihad Stadium & Joie Stadium)
-mancity_feeds = [
+# 1. MAN CITY FIXTURES ([Etihad] & [Joie] via Fixtur.es)
+football_feeds = [
     (
-        "https://mancity.com",
-        "[Etihad Stadium]",
+        "https://fixtur.es",
+        "[Etihad]",
+        "Etihad Stadium, Manchester",
     ),
     (
-        "https://mancity.com",
-        "[Joie Stadium]",
-    ),
-    (
-        "https://mancity.com",
-        "[Joie Stadium]",
-    ),
-    (
-        "https://mancity.com",
-        "[Joie Stadium]",
+        "https://fixtur.es",
+        "[Joie]",
+        "Joie Stadium, Etihad Campus, Manchester",
     ),
 ]
 
-mancity_added = 0
-for url, default_venue in mancity_feeds:
+for page_url, default_tag, default_loc in football_feeds:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        if resp.status_code == 200 and "BEGIN:VCALENDAR" in resp.text:
-            c = Calendar(resp.text)
-            for event in c.events:
-                summary = event.name or ""
-                loc = (event.location or "").lower()
-                is_home = (
-                    summary.lower().startswith("manchester city v")
-                    or "etihad" in loc
-                    or "joie" in loc
-                    or "academy" in loc
-                )
-                if is_home:
-                    venue_tag = (
-                        "[Etihad Stadium]" if "etihad" in loc else default_venue
+        b_resp = requests.get(page_url, headers=HEADERS, timeout=15)
+        soup = BeautifulSoup(b_resp.text, "html.parser")
+        ics_link = soup.find("a", href=re.compile(r"\.ics"))
+        if ics_link:
+            cal_url = ics_link["href"].replace("webcal://", "https://")
+            if cal_url.startswith("/"):
+                cal_url = "https://fixtur.es" + cal_url
+            cal_resp = requests.get(cal_url, headers=HEADERS, timeout=15)
+            if "BEGIN:VCALENDAR" in cal_resp.text:
+                c = Calendar(cal_resp.text)
+                for event in c.events:
+                    summary = event.name or ""
+                    loc = (event.location or "").lower()
+                    is_home = (
+                        summary.lower().startswith("manchester city -")
+                        or summary.lower().startswith("manchester city women -")
+                        or "etihad" in loc
+                        or "joie" in loc
                     )
-                    if not summary.startswith("["):
+                    if is_home:
+                        if "etihad" in loc:
+                            venue_tag = "[Etihad]"
+                            clean_loc = "Etihad Stadium, Manchester"
+                        else:
+                            venue_tag = default_tag
+                            clean_loc = default_loc
+
                         event.name = f"{venue_tag} {summary}"
-                    key = f"{event.name.lower()}_{str(event.begin)[:10]}"
-                    if key not in seen_events:
-                        master_cal.events.add(event)
-                        seen_events.add(key)
-                        mancity_added += 1
-        else:
-            print(f"Man City feed returned status {resp.status_code} for {url}")
+                        event.location = clean_loc
+                        if event.description:
+                            cleaned_desc = re.sub(
+                                r"Calendar not up to date\?.*",
+                                "",
+                                event.description,
+                                flags=re.S,
+                            ).strip()
+                            event.description = cleaned_desc
+
+                        key = f"{event.name.lower()}_{str(event.begin)[:10]}"
+                        if key not in seen_events:
+                            master_cal.events.add(event)
+                            seen_events.add(key)
     except Exception as e:
-        print(f"Error fetching Man City feed {url}: {e}")
+        print(f"Football feed error for {page_url}: {e}")
 
-# Backup for Man City Men's & Women's home matches if api-prod blocks GitHub
-if mancity_added == 0:
-    backup_feeds = [
-        ("https://fixtur.es/en/team/manchester-city", "[Etihad Stadium]"),
-        ("https://fixtur.es/en/team/manchester-city-women", "[Joie Stadium]"),
-    ]
-    for b_url, venue_tag in backup_feeds:
-        try:
-            b_resp = requests.get(b_url, headers=HEADERS, timeout=15)
-            soup = BeautifulSoup(b_resp.text, "html.parser")
-            ics_link = soup.find("a", href=re.compile(r"\.ics"))
-            if ics_link:
-                cal_url = ics_link["href"].replace("webcal://", "https://")
-                if cal_url.startswith("/"):
-                    cal_url = "https://fixtur.es" + cal_url
-                cal_resp = requests.get(cal_url, headers=HEADERS, timeout=15)
-                if "BEGIN:VCALENDAR" in cal_resp.text:
-                    c = Calendar(cal_resp.text)
-                    for event in c.events:
-                        summary = event.name or ""
-                        if summary.lower().startswith("manchester city -"):
-                            event.name = f"{venue_tag} {summary}"
-                            key = f"{event.name.lower()}_{str(event.begin)[:10]}"
-                            if key not in seen_events:
-                                master_cal.events.add(event)
-                                seen_events.add(key)
-        except Exception as e:
-            print(f"Backup Man City feed error: {e}")
-
-# 2. CO-OP LIVE
-for page in [1, 2, 3]:
+# 2. CO-OP LIVE ([Co-op])
+for page in:
     try:
         page_url = (
-            "https://www.cooplive.com/events"
+            "https://cooplive.com"
             if page == 1
             else f"https://cooplive.com{page}"
         )
@@ -141,7 +122,7 @@ for page in [1, 2, 3]:
                         item.get("@type", "")
                     ):
                         add_unique_event(
-                            name=f"[Co-op Live] {item.get('name', 'Event')}",
+                            name=f"[Co-op] {item.get('name', 'Event')}",
                             begin=item.get("startDate"),
                             location="Co-op Live, Manchester",
                             description=item.get("url", page_url),
@@ -177,10 +158,10 @@ for page in [1, 2, 3]:
                     try:
                         parsed_dt = date_parser.parse(first_date, fuzzy=True)
                         add_unique_event(
-                            name=f"[Co-op Live] {title}",
+                            name=f"[Co-op] {title}",
                             begin=parsed_dt.strftime("%Y-%m-%d"),
                             location="Co-op Live, Manchester",
-                            description="https://www.cooplive.com"
+                            description="https://cooplive.com"
                             + link["href"],
                             all_day=True,
                         )
@@ -189,7 +170,7 @@ for page in [1, 2, 3]:
     except Exception as e:
         print(f"Error scraping Co-op Live page {page}: {e}")
 
-# 3. NATIONAL CYCLING CENTRE
+# 3. NATIONAL CYCLING CENTRE ([NCS])
 try:
     ncc_resp = requests.get(
         "https://nationalcyclingcentre.com",
@@ -210,7 +191,7 @@ try:
             try:
                 parsed_dt = date_parser.parse(clean_date, fuzzy=True)
                 add_unique_event(
-                    name=f"[National Cycling Centre] {title}",
+                    name=f"[NCS] {title}",
                     begin=parsed_dt.strftime("%Y-%m-%d"),
                     location="National Cycling Centre, Manchester",
                     description="https://nationalcyclingcentre.com",
@@ -225,7 +206,4 @@ except Exception as e:
 with open("eastlands_events.ics", "w", encoding="utf-8") as f:
     f.writelines(master_cal.serialize_iter())
 
-print(
-    f"Done! Total events saved: {len(master_cal.events)} (Man City:"
-    f" {mancity_added})"
-)
+print(f"Done! Total events saved: {len(master_cal.events)}")
