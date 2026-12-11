@@ -2,192 +2,192 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DESCRIPTION:https://cooplive.com/events/electric-callboy-tgmc
+DTSTART;VALUE=DATE:20270416
+DESCRIPTION:https://cooplive.com/events/teddy-swims-njnf
 LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Electric Callboy
-UID:d3a1d732-33a8-4ce8-834a-ede65569354b@d3a1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270122
-DESCRIPTION:https://cooplive.com/events/wwe-qg8t
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] WWE
-UID:3df51f10-3d7e-43e4-b34d-9c6907f1cfd6@3df5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270212
-DESCRIPTION:https://cooplive.com/events/nothing-but-thieves-ql2t
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Nothing But Thieves
-UID:e76efabb-2b4d-4009-9a69-a64df4caed7c@e76e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270117
-DESCRIPTION:https://cooplive.com/events/nba-regular-season-game-52tn
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] NBA: REGULAR SEASON GAME
-UID:a8c74c15-1368-4e2c-875a-c66457b376a1@a8c7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270313
-DESCRIPTION:https://cooplive.com/events/megadeth-z9w4
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Megadeth
-UID:f497b509-13ae-4d4b-a681-8f5666dbb730@f497.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270429
-DESCRIPTION:https://cooplive.com/events/thirty-seconds-to-mars-spc2
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Thirty Seconds To Mars
-UID:e0adb44c-8abc-4cd8-bbbc-cff8d4745de8@e0ad.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270326
-DESCRIPTION:https://cooplive.com/events/sonny-fodera-hdbz
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Sonny Fodera
-UID:efacb440-f62c-4bb1-98ac-c133cacf2bdc@efac.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270309
-DESCRIPTION:https://cooplive.com/events/n-dubz-ny5f
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] N-DUBZ
-UID:6f053af0-b509-42ce-ade5-cb5fe482557e@6f05.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:https://cooplive.com/events/donny-osmond-r487
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Donny Osmond
-UID:80858e56-e773-48f4-adcc-580932a5d15a@8085.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DESCRIPTION:https://cooplive.com/events/songs-of-freedom-qhst
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Songs of freedom
-UID:7c84c750-c31e-4f01-bb65-4ca726048abd@7c84.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270422
-DESCRIPTION:https://cooplive.com/events/gracie-abrams-9s75
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Gracie Abrams
-UID:853866c8-f27e-4cac-865d-d609e8cffc42@8538.org
+SUMMARY:[Co-op] Teddy Swims
+UID:36b478e3-7b42-45ba-aef4-581d8f7354ed@36b4.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270130
 DESCRIPTION:https://cooplive.com/events/daniel-dubois-vs-joseph-parker-d2g9
 LOCATION:Co-op Live\, Manchester
 SUMMARY:[Co-op] Daniel Dubois VS Joseph Parker
-UID:1d1c72cc-baf5-4b5f-a659-6dc4fe7f8049@1d1c.org
+UID:2a265b0a-8224-4804-b7eb-1929a51c3618@2a26.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270403
-DESCRIPTION:https://cooplive.com/events/james-blunt-4553
+DTSTART;VALUE=DATE:20270123
+DESCRIPTION:https://cooplive.com/events/electric-callboy-tgmc
 LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] James Blunt
-UID:ee4d5447-70ed-4b0f-905b-9ffe0cb26b9e@ee4d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270416
-DESCRIPTION:https://cooplive.com/events/teddy-swims-njnf
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Teddy Swims
-UID:f610179c-4106-4dfd-b84d-ca14d2441867@f610.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270327
-DESCRIPTION:https://cooplive.com/events/sub-focus-l6wg
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Sub Focus
-UID:bf89f30d-e35a-46f9-b430-387afa54cba6@bf89.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270319
-DESCRIPTION:https://cooplive.com/events/chase-and-status-m1hx
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Chase & Status
-UID:e745a22d-6abe-46b2-9d7f-5f78a4e045d3@e745.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:https://cooplive.com/events/jamie-t-flgq
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Jamie T
-UID:335cb5c5-5006-4279-a7dd-a7f4b2de9020@335c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270129
-DESCRIPTION:https://cooplive.com/events/a-boogie-wit-da-hoodie-9js5
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] A Boogie Wit Da Hoodie
-UID:1087a0f7-1779-48f3-b7f7-b5988b4cb172@1087.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DESCRIPTION:https://cooplive.com/events/the-lord-of-the-rings-bryd
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] The Lord of the Rings
-UID:92aa0efa-b574-4f33-b270-09f9bdfb09f0@92aa.org
+SUMMARY:[Co-op] Electric Callboy
+UID:88f83e5f-db9f-49af-8179-0c0b0e3e8468@88f8.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270227
 DESCRIPTION:https://cooplive.com/events/the-brit-awards-2027-hmvz
 LOCATION:Co-op Live\, Manchester
 SUMMARY:[Co-op] The BRIT Awards 2027
-UID:16d6bace-4919-494c-8395-1f45d028839d@16d6.org
+UID:0bfe2869-4639-40ef-904e-febb49c57780@0bfe.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270312
-DESCRIPTION:https://cooplive.com/events/rush-fjyq
+DTSTART;VALUE=DATE:20270309
+DESCRIPTION:https://cooplive.com/events/n-dubz-ny5f
 LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Rush
-UID:722d39ed-5270-4514-8da1-a6ce68647a2f@722d.org
+SUMMARY:[Co-op] N-DUBZ
+UID:c80525a2-d117-4264-90f9-8fbb11bdafcc@c805.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DESCRIPTION:https://cooplive.com/events/blossoms-mcgx
+DTSTART;VALUE=DATE:20270129
+DESCRIPTION:https://cooplive.com/events/a-boogie-wit-da-hoodie-9js5
 LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Blossoms
-UID:846af12e-0161-4fd5-b89b-680f30d5865e@846a.org
+SUMMARY:[Co-op] A Boogie Wit Da Hoodie
+UID:ce357ac9-fa15-43a7-91f8-beaa277a5bd4@ce35.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270203
+DESCRIPTION:https://cooplive.com/events/songs-of-freedom-qhst
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Songs of freedom
+UID:987d6109-848d-498c-8056-da19a69897bb@987d.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270327
+DESCRIPTION:https://cooplive.com/events/sub-focus-l6wg
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Sub Focus
+UID:ada3c1b7-aa47-447c-9ffa-01a38b2a4c99@ada3.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270102
 DESCRIPTION:https://cooplive.com/events/jack-whitehall-qyst
 LOCATION:Co-op Live\, Manchester
 SUMMARY:[Co-op] Jack Whitehall
-UID:d825b5f8-bbf7-4aab-bc80-a5293df2c566@d825.org
+UID:b24f9a4d-8093-401e-9ee5-232bd9a00e1e@b24f.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270217
-DESCRIPTION:https://cooplive.com/events/charli-xcx-thxc
+DTSTART;VALUE=DATE:20270313
+DESCRIPTION:https://cooplive.com/events/megadeth-z9w4
 LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Charli xcx
-UID:e43be272-84bd-4d63-a816-5c0a6e9969bf@e43b.org
+SUMMARY:[Co-op] Megadeth
+UID:37e61abb-190f-4dde-b9aa-3c07cba22846@37e6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270403
+DESCRIPTION:https://cooplive.com/events/james-blunt-4553
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] James Blunt
+UID:9b3369d5-6a3f-42f9-847f-9d7fcb5fefce@9b33.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DESCRIPTION:https://cooplive.com/events/sonny-fodera-hdbz
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Sonny Fodera
+UID:a83bbc6f-7ed9-44db-b32f-011e78527831@a83b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:https://cooplive.com/events/the-lord-of-the-rings-bryd
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] The Lord of the Rings
+UID:f9c6614d-753e-4cc1-8219-fa97bf661ef3@f9c6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DESCRIPTION:https://cooplive.com/events/nothing-but-thieves-ql2t
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Nothing But Thieves
+UID:698b0fbe-d6e0-498d-8a8a-e3f4afce49c6@698b.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270306
 DESCRIPTION:https://cooplive.com/events/dominic-fike-fgcq
 LOCATION:Co-op Live\, Manchester
 SUMMARY:[Co-op] Dominic Fike
-UID:fe6ebb9c-53cd-48c3-8912-22556855045b@fe6e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270402
-DESCRIPTION:https://cooplive.com/events/trivium-dsl9
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Trivium
-UID:31e342f3-8ad9-42a9-9525-713c3eabfb1a@31e3.org
+UID:8634373c-46f5-4031-8a4c-31d7c26d01e2@8634.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
 DESCRIPTION:https://cooplive.com/events/kasabian-sw12
 LOCATION:Co-op Live\, Manchester
 SUMMARY:[Co-op] Kasabian
-UID:22d9abc3-c61e-44ed-b13d-74373de2a9e3@22d9.org
+UID:767fa959-3ed7-4917-a1c5-2017334ffd4c@767f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270124
+DESCRIPTION:https://cooplive.com/events/donny-osmond-r487
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Donny Osmond
+UID:2860b6a6-cfeb-49db-85ac-0b3d48fdb583@2860.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270429
+DESCRIPTION:https://cooplive.com/events/thirty-seconds-to-mars-spc2
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Thirty Seconds To Mars
+UID:d9317454-3a60-41fb-94bc-b2f4dbca2cfd@d931.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:https://cooplive.com/events/blossoms-mcgx
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Blossoms
+UID:8f08a738-31bf-4aaf-bb6e-37411fd36167@8f08.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:https://cooplive.com/events/jamie-t-flgq
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Jamie T
+UID:278657be-b6a4-4b0f-a596-bd2231663881@2786.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270402
+DESCRIPTION:https://cooplive.com/events/trivium-dsl9
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Trivium
+UID:c7f4d1a0-861d-4381-9a47-a22ed47be4b8@c7f4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270422
+DESCRIPTION:https://cooplive.com/events/gracie-abrams-9s75
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Gracie Abrams
+UID:a00064e8-8457-43e3-90a4-682f1d7b4b4c@a000.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+DESCRIPTION:https://cooplive.com/events/wwe-qg8t
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] WWE
+UID:e09efd1a-cad6-4de5-b357-1378b238ace2@e09e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270312
+DESCRIPTION:https://cooplive.com/events/rush-fjyq
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Rush
+UID:c94e8bc5-a740-4fb3-8b10-01990cd7bfae@c94e.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270319
+DESCRIPTION:https://cooplive.com/events/chase-and-status-m1hx
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Chase & Status
+UID:59929df4-f778-4769-9132-00bc16963be4@5992.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270117
+DESCRIPTION:https://cooplive.com/events/nba-regular-season-game-52tn
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] NBA: REGULAR SEASON GAME
+UID:65243e5b-1ca1-4d7f-b799-0b733e647239@6524.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270217
+DESCRIPTION:https://cooplive.com/events/charli-xcx-thxc
+LOCATION:Co-op Live\, Manchester
+SUMMARY:[Co-op] Charli xcx
+UID:8563898d-e810-4007-b8ce-be86507aeefc@8563.org
 END:VEVENT
 END:VCALENDAR
