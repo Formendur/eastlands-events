@@ -1,4 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DESCRIPTION:https://www.nationalcyclingcentre.com/events
+LOCATION:National Cycling Centre\, Manchester
+SUMMARY:[National Cycling Centre] Lloyds National Track Series Round 2
+UID:9f4310de-052d-4efd-9d34-69ed52b02ef6@9f43.org
+END:VEVENT
 END:VCALENDAR
