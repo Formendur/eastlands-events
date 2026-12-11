@@ -49,15 +49,6 @@ HOME_VENUES = {
     "city football academy": "Joie Stadium",
 }
 
-# Short labels shown at the start of each event title, e.g. "[Co-op] Blossoms".
-# Change the right-hand side to whatever you like.
-SHORT_LABELS = {
-    "Etihad Stadium": "Etihad",
-    "Joie Stadium": "Joie",
-    "Co-op Live": "Co-op",
-    "National Cycling Centre": "NCC",
-}
-
 COOP_LIVE_URL = "https://www.cooplive.com/events"
 NCC_URL = "https://www.nationalcyclingcentre.com/events"
 
@@ -299,7 +290,7 @@ def football_events(session):
             uid = ev.get("UID", ("", {}))[0] or make_uid(label, summary, start)
             events.append({
                 "uid": f"{label.replace(' ', '-').lower()}-{uid}",
-                "summary": f"[{SHORT_LABELS.get(venue, venue)}] {summary}",
+                "summary": f"[{venue}] {summary}",
                 "start": start,
                 "end": end,
                 "location": location or f"{venue}, Manchester",
@@ -370,7 +361,7 @@ def coop_live_events(session):
             note = "" if timed else f"\nTimes: {date_text}"
             events.append({
                 "uid": make_uid("coop", link, start),
-                "summary": f"[{SHORT_LABELS['Co-op Live']}] {title}",
+                "summary": f"[Co-op Live] {title}",
                 "start": start,
                 "end": end,
                 "location": "Co-op Live, Etihad Campus, Manchester",
@@ -437,7 +428,7 @@ def ncc_events(session):
         desc = link + (f"\nTickets: {book_el['href']}" if book_el else "")
         events.append({
             "uid": make_uid("ncc", link, start),
-            "summary": f"[{SHORT_LABELS['National Cycling Centre']}] {short}",
+            "summary": f"[National Cycling Centre] {short}",
             "start": start,
             "end": end,
             "location": "National Cycling Centre, Stuart Street, Manchester",
