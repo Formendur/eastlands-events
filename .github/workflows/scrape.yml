@@ -21,7 +21,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 ics
+        run: pip install requests beautifulsoup4 ics python-dateutil
 
       - name: Run scraper script
         run: python update_calendar.py
