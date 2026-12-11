@@ -1,193 +1,849 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:ics.py - http://git.io/lLljaA
+PRODID:-//eastlands-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Etihad Campus Events
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270416
-DESCRIPTION:https://cooplive.com/events/teddy-swims-njnf
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Teddy Swims
-UID:36b478e3-7b42-45ba-aef4-581d8f7354ed@36b4.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270130
-DESCRIPTION:https://cooplive.com/events/daniel-dubois-vs-joseph-parker-d2g9
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Daniel Dubois VS Joseph Parker
-UID:2a265b0a-8224-4804-b7eb-1929a51c3618@2a26.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270123
-DESCRIPTION:https://cooplive.com/events/electric-callboy-tgmc
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Electric Callboy
-UID:88f83e5f-db9f-49af-8179-0c0b0e3e8468@88f8.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270227
-DESCRIPTION:https://cooplive.com/events/the-brit-awards-2027-hmvz
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] The BRIT Awards 2027
-UID:0bfe2869-4639-40ef-904e-febb49c57780@0bfe.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270309
-DESCRIPTION:https://cooplive.com/events/n-dubz-ny5f
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] N-DUBZ
-UID:c80525a2-d117-4264-90f9-8fbb11bdafcc@c805.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270129
-DESCRIPTION:https://cooplive.com/events/a-boogie-wit-da-hoodie-9js5
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] A Boogie Wit Da Hoodie
-UID:ce357ac9-fa15-43a7-91f8-beaa277a5bd4@ce35.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DESCRIPTION:https://cooplive.com/events/songs-of-freedom-qhst
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Songs of freedom
-UID:987d6109-848d-498c-8056-da19a69897bb@987d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270327
-DESCRIPTION:https://cooplive.com/events/sub-focus-l6wg
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Sub Focus
-UID:ada3c1b7-aa47-447c-9ffa-01a38b2a4c99@ada3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270102
-DESCRIPTION:https://cooplive.com/events/jack-whitehall-qyst
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Jack Whitehall
-UID:b24f9a4d-8093-401e-9ee5-232bd9a00e1e@b24f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270313
-DESCRIPTION:https://cooplive.com/events/megadeth-z9w4
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Megadeth
-UID:37e61abb-190f-4dde-b9aa-3c07cba22846@37e6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270403
-DESCRIPTION:https://cooplive.com/events/james-blunt-4553
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] James Blunt
-UID:9b3369d5-6a3f-42f9-847f-9d7fcb5fefce@9b33.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270326
-DESCRIPTION:https://cooplive.com/events/sonny-fodera-hdbz
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Sonny Fodera
-UID:a83bbc6f-7ed9-44db-b32f-011e78527831@a83b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DESCRIPTION:https://cooplive.com/events/the-lord-of-the-rings-bryd
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] The Lord of the Rings
-UID:f9c6614d-753e-4cc1-8219-fa97bf661ef3@f9c6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270212
-DESCRIPTION:https://cooplive.com/events/nothing-but-thieves-ql2t
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Nothing But Thieves
-UID:698b0fbe-d6e0-498d-8a8a-e3f4afce49c6@698b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270306
-DESCRIPTION:https://cooplive.com/events/dominic-fike-fgcq
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Dominic Fike
-UID:8634373c-46f5-4031-8a4c-31d7c26d01e2@8634.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DESCRIPTION:https://cooplive.com/events/kasabian-sw12
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Kasabian
-UID:767fa959-3ed7-4917-a1c5-2017334ffd4c@767f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270124
-DESCRIPTION:https://cooplive.com/events/donny-osmond-r487
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Donny Osmond
-UID:2860b6a6-cfeb-49db-85ac-0b3d48fdb583@2860.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270429
-DESCRIPTION:https://cooplive.com/events/thirty-seconds-to-mars-spc2
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Thirty Seconds To Mars
-UID:d9317454-3a60-41fb-94bc-b2f4dbca2cfd@d931.org
-END:VEVENT
-BEGIN:VEVENT
+UID:c82fc4811af6b0b96745@eastlands-events
+DTSTAMP:20261211T130656Z
 DTSTART;VALUE=DATE:20261211
-DESCRIPTION:https://cooplive.com/events/blossoms-mcgx
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Blossoms
-UID:8f08a738-31bf-4aaf-bb6e-37411fd36167@8f08.org
+DTEND;VALUE=DATE:20261212
+SUMMARY:[Co-op Live] Blossoms
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Plus Support From The Royston Club and The Guest List\nTimes: F
+ ri 11 Dec 2026 Multiple times\nhttps://www.cooplive.com/events/blossoms-mc
+ gx
+URL:https://www.cooplive.com/events/blossoms-mcgx
 END:VEVENT
 BEGIN:VEVENT
+UID:b70ffa79caf1b9a2ff32@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[Co-op Live] The Lord of the Rings
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Fellowship of the Ring in Concert\nTimes: Sat 12 Dec 2026 M
+ ultiple times\nhttps://www.cooplive.com/events/the-lord-of-the-rings-bryd
+URL:https://www.cooplive.com/events/the-lord-of-the-rings-bryd
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795563-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Chelsea
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795563\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-6532338-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Bradford City
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/6532338\nEFL Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-6148618-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Austria Wien (W)
+LOCATION:Joie Stadium\, 400 Ashton New Road\, Manchester\, ENG
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/6148618\nWomen's C
+ hampions League
+END:VEVENT
+BEGIN:VEVENT
+UID:5d27f679b04ce898184e@eastlands-events
+DTSTAMP:20261211T130656Z
 DTSTART;VALUE=DATE:20261218
-DESCRIPTION:https://cooplive.com/events/jamie-t-flgq
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Jamie T
-UID:278657be-b6a4-4b0f-a596-bd2231663881@2786.org
+DTEND;VALUE=DATE:20261219
+SUMMARY:[Co-op Live] Jamie T
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Ghosts UK Tour\nTimes: Fri 18 Dec 2026 Multiple times\nhttps://
+ www.cooplive.com/events/jamie-t-flgq
+URL:https://www.cooplive.com/events/jamie-t-flgq
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270402
-DESCRIPTION:https://cooplive.com/events/trivium-dsl9
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Trivium
-UID:c7f4d1a0-861d-4381-9a47-a22ed47be4b8@c7f4.org
+UID:ac78e8aff390f37336ed@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Co-op Live] Kasabian
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:PLUS VERY SPECIAL GUESTS THE VACCINES\nTimes: Sat 19 Dec 2026 M
+ ultiple times\nhttps://www.cooplive.com/events/kasabian-sw12
+URL:https://www.cooplive.com/events/kasabian-sw12
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270422
-DESCRIPTION:https://cooplive.com/events/gracie-abrams-9s75
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Gracie Abrams
-UID:a00064e8-8457-43e3-90a4-682f1d7b4b4c@a000.org
+UID:8448649ebb5bf34b427f@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:[National Cycling Centre] Lloyds National Track Series Round 2
+LOCATION:National Cycling Centre\, Stuart Street\, Manchester
+DESCRIPTION:Lloyds National Track Series Round 2 - Saturday 19th and Sunday
+  20th December 2026\nhttps://www.nationalcyclingcentre.com/events/lloyds-n
+ ational-track-series-round-3-saturday-19th-and-sunday-20th-december-2026\n
+ Tickets: https://www.ticketsource.com/gll/lloyds-national-track-series/e-g
+ lqzee
+URL:https://www.nationalcyclingcentre.com/events/lloyds-national-track-seri
+ es-round-3-saturday-19th-and-sunday-20th-december-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:man-city-5795572-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Hull City
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795572\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981716-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20261220T120000Z
+DTEND:20261220T140000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Everton (W)
+LOCATION:Joie Stadium\, 400 Ashton New Road\, Manchester\, ENG
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981716\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:b712bc907e35b4948b3d@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[Co-op Live] Jack Whitehall
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Bad Influence\nTimes: Sat 2 Jan 2027 Multiple times\nhttps://ww
+ w.cooplive.com/events/jack-whitehall-qyst
+URL:https://www.cooplive.com/events/jack-whitehall-qyst
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795602-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Tottenham Hotspur
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795602\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981723-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270110T140000Z
+DTEND:20270110T160000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Chelsea (W)
+LOCATION:Joie Stadium\, 400 Ashton New Road\, Manchester\, ENG
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981723\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019249-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270111T190000Z
+DTEND:20270111T210000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Liverpool U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019249\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019253-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270115T190000Z
+DTEND:20270115T210000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Everton U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019253\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795622-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Nottingham Forest
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795622\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:365a99979e1c49a6c8e7@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270117T153000Z
+DTEND:20270117T183000Z
+SUMMARY:[Co-op Live] NBA: REGULAR SEASON GAME
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:New Orleans Pelicans vs San Antonio Spurs\nhttps://www.cooplive
+ .com/events/nba-regular-season-game-52tn
+URL:https://www.cooplive.com/events/nba-regular-season-game-52tn
+END:VEVENT
+BEGIN:VEVENT
+UID:7d870af226fb154b1d79@eastlands-events
+DTSTAMP:20261211T130656Z
 DTSTART;VALUE=DATE:20270122
-DESCRIPTION:https://cooplive.com/events/wwe-qg8t
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] WWE
-UID:e09efd1a-cad6-4de5-b357-1378b238ace2@e09e.org
+DTEND;VALUE=DATE:20270123
+SUMMARY:[Co-op Live] WWE
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Friday Night Smackdown\nTimes: Fri 22 Jan 2027 Multiple times\n
+ https://www.cooplive.com/events/wwe-qg8t
+URL:https://www.cooplive.com/events/wwe-qg8t
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270312
-DESCRIPTION:https://cooplive.com/events/rush-fjyq
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Rush
-UID:c94e8bc5-a740-4fb3-8b10-01990cd7bfae@c94e.org
+UID:a64a8b50455714906ab8@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[Co-op Live] Electric Callboy
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Tanzneid World Tour 2027\nTimes: Sat 23 Jan 2027 Multiple times
+ \nhttps://www.cooplive.com/events/electric-callboy-tgmc
+URL:https://www.cooplive.com/events/electric-callboy-tgmc
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270319
-DESCRIPTION:https://cooplive.com/events/chase-and-status-m1hx
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Chase & Status
-UID:59929df4-f778-4769-9132-00bc16963be4@5992.org
+UID:f129f1886f62d3119e5c@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:[Co-op Live] Donny Osmond
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:VIVA UK\nTimes: Sun 24 Jan 2027 Multiple times\nhttps://www.coo
+ plive.com/events/donny-osmond-r487
+URL:https://www.cooplive.com/events/donny-osmond-r487
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270117
-DESCRIPTION:https://cooplive.com/events/nba-regular-season-game-52tn
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] NBA: REGULAR SEASON GAME
-UID:65243e5b-1ca1-4d7f-b799-0b733e647239@6524.org
+UID:man-city-women-5981738-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Charlton (W)
+LOCATION:Joie Stadium\, 400 Ashton New Road\, Manchester\, ENG
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981738\nWSL
 END:VEVENT
 BEGIN:VEVENT
+UID:man-city-6106255-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Sporting CP
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/6106255\nChampions Leagu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe4c16802e352a34296@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:[Co-op Live] A Boogie Wit Da Hoodie
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:10 Years of Artist\nTimes: Fri 29 Jan 2027 - Sun 31 Jan 2027\nh
+ ttps://www.cooplive.com/events/a-boogie-wit-da-hoodie-9js5
+URL:https://www.cooplive.com/events/a-boogie-wit-da-hoodie-9js5
+END:VEVENT
+BEGIN:VEVENT
+UID:2e531e071db314415f08@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270130T180000Z
+DTEND:20270130T210000Z
+SUMMARY:[Co-op Live] Daniel Dubois VS Joseph Parker
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:New Year's Retribution - WBO WORLD HEAVYWEIGHT CHAMPIONSHIP\nht
+ tps://www.cooplive.com/events/daniel-dubois-vs-joseph-parker-d2g9
+URL:https://www.cooplive.com/events/daniel-dubois-vs-joseph-parker-d2g9
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795642-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270131T163000Z
+DTEND:20270131T183000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Arsenal
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795642\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5198679bf9e62fb647@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270203T190000Z
+DTEND:20270203T220000Z
+SUMMARY:[Co-op Live] Songs of freedom
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Benefit Concert For The Women And Children Of Ukraine\nhttps://
+ www.cooplive.com/events/songs-of-freedom-qhst
+URL:https://www.cooplive.com/events/songs-of-freedom-qhst
+END:VEVENT
+BEGIN:VEVENT
+UID:d62bf7e8471d8ac12da0@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[Co-op Live] Nothing But Thieves
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Support From Grandson & Tom A Smith\nTimes: Fri 12 Feb 2027 Mul
+ tiple times\nhttps://www.cooplive.com/events/nothing-but-thieves-ql2t
+URL:https://www.cooplive.com/events/nothing-but-thieves-ql2t
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019300-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270212T190000Z
+DTEND:20270212T210000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Middlesbrough U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019300\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981763-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Manchester United (W)
+LOCATION:Joie Stadium
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981763\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:4c96d6636d5b85a6838a@eastlands-events
+DTSTAMP:20261211T130656Z
 DTSTART;VALUE=DATE:20270217
-DESCRIPTION:https://cooplive.com/events/charli-xcx-thxc
-LOCATION:Co-op Live\, Manchester
-SUMMARY:[Co-op] Charli xcx
-UID:8563898d-e810-4007-b8ce-be86507aeefc@8563.org
+DTEND;VALUE=DATE:20270218
+SUMMARY:[Co-op Live] Charli xcx
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Music\, Fashion\, Film Tour\nTimes: Wed 17 Feb 2027 Multiple ti
+ mes\nhttps://www.cooplive.com/events/charli-xcx-thxc
+URL:https://www.cooplive.com/events/charli-xcx-thxc
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019312-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270219T190000Z
+DTEND:20270219T210000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Brighton & Hove Albion 
+ U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019312\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795672-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Newcastle United
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795672\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:9fcc6038277ff1ad5022@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[Co-op Live] The BRIT Awards 2027
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Celebrating 50 years of The BRITs\nTimes: Sat 27 Feb 2027 Multi
+ ple times\nhttps://www.cooplive.com/events/the-brit-awards-2027-hmvz
+URL:https://www.cooplive.com/events/the-brit-awards-2027-hmvz
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795692-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Everton
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795692\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:7bb2fa13a4bcacd76e9e@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[Co-op Live] Dominic Fike
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Comedy Tragedy Parody Tour\nTimes: Sat 6 Mar 2027 Multiple time
+ s\nhttps://www.cooplive.com/events/dominic-fike-fgcq
+URL:https://www.cooplive.com/events/dominic-fike-fgcq
+END:VEVENT
+BEGIN:VEVENT
+UID:3f30ff3e235b42a42aff@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:[Co-op Live] N-DUBZ
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Legacy Tour 2027 - 360° arena experience\nTimes: Tue 9 Mar
+  2027 - Thu 11 Mar 2027\nhttps://www.cooplive.com/events/n-dubz-ny5f
+URL:https://www.cooplive.com/events/n-dubz-ny5f
+END:VEVENT
+BEGIN:VEVENT
+UID:798e51a63fe4fdddb9c5@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:[Co-op Live] Rush
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Fifty Something Tour\nTimes: Fri 12 Mar 2027 - Sun 14 Mar 2027\
+ nhttps://www.cooplive.com/events/rush-fjyq
+URL:https://www.cooplive.com/events/rush-fjyq
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019357-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270312T190000Z
+DTEND:20270312T210000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Southampton U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019357\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:94f01f3ec44efe654042@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270313T190000Z
+DTEND:20270313T220000Z
+SUMMARY:[Co-op Live] Megadeth
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Hibernation Of The Nations Tour\nhttps://www.cooplive.com/event
+ s/megadeth-z9w4
+URL:https://www.cooplive.com/events/megadeth-z9w4
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981769-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270314T140000Z
+DTEND:20270314T160000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Aston Villa (W)
+LOCATION:Joie Stadium
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981769\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:2031f661d41a2dd2bd60@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:[Co-op Live] Chase & Status
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:LIVE\nTimes: Fri 19 Mar 2027 Multiple times\nhttps://www.coopli
+ ve.com/events/chase-and-status-m1hx
+URL:https://www.cooplive.com/events/chase-and-status-m1hx
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795712-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Manchester United
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795712\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:923862adba2ee88a1a7c@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[Co-op Live] Sonny Fodera
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:AREN4\nTimes: Fri 26 Mar 2027 Multiple times\nhttps://www.coopl
+ ive.com/events/sonny-fodera-hdbz
+URL:https://www.cooplive.com/events/sonny-fodera-hdbz
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981778-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270327T140000Z
+DTEND:20270327T160000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - Crystal Palace (W)
+LOCATION:Joie Stadium
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981778\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:c57d27d1349a311c75b0@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270327T190000Z
+DTEND:20270327T220000Z
+SUMMARY:[Co-op Live] Sub Focus
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:presents Circular Sound\nhttps://www.cooplive.com/events/sub-fo
+ cus-l6wg
+URL:https://www.cooplive.com/events/sub-focus-l6wg
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d28681ee1382e29473@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270402T180000Z
+DTEND:20270402T210000Z
+SUMMARY:[Co-op Live] Trivium
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Special Guest In Flames\nhttps://www.cooplive.com/events/triviu
+ m-dsl9
+URL:https://www.cooplive.com/events/trivium-dsl9
+END:VEVENT
+BEGIN:VEVENT
+UID:dbfeff6975883c314c36@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[Co-op Live] James Blunt
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Airplane Mode Tour\nTimes: Sat 3 Apr 2027 Multiple times\nhttps
+ ://www.cooplive.com/events/james-blunt-4553
+URL:https://www.cooplive.com/events/james-blunt-4553
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019124-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270405T180000Z
+DTEND:20270405T200000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Manchester United U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019124\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-u21-1000019385-860800@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270409T180000Z
+DTEND:20270409T200000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City U21 - Bournemouth U21
+LOCATION:City Football Academy
+DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019385\nPremier 
+ League 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cd752af5235ffa6c2eb5@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:[Co-op Live] Teddy Swims
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:THE UGLY TOUR\nTimes: Fri 16 Apr 2027 - Sun 18 Apr 2027\nhttps:
+ //www.cooplive.com/events/teddy-swims-njnf
+URL:https://www.cooplive.com/events/teddy-swims-njnf
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795732-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Crystal Palace
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795732\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c9ded5a6eb93f9d156@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:[Co-op Live] Gracie Abrams
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Look At My Life Tour\nTimes: Thu 22 Apr 2027 - Sun 25 Apr 2
+ 027\nhttps://www.cooplive.com/events/gracie-abrams-9s75
+URL:https://www.cooplive.com/events/gracie-abrams-9s75
+END:VEVENT
+BEGIN:VEVENT
+UID:1273ee4d18a2e7fd0dc1@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:[Co-op Live] Thirty Seconds To Mars
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:A Beautiful Lie Vs This Is War\nTimes: Thu 29 Apr 2027 Multiple
+  times\nhttps://www.cooplive.com/events/thirty-seconds-to-mars-spc2
+URL:https://www.cooplive.com/events/thirty-seconds-to-mars-spc2
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795753-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Brentford
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795753\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:f207d9f90a18e0eb0b77@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:[Co-op Live] John Bishop
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Let's Go!\nTimes: Sun 2 May 2027 Multiple times\nhttps://www.co
+ oplive.com/events/john-bishop-ns9f
+URL:https://www.cooplive.com/events/john-bishop-ns9f
+END:VEVENT
+BEGIN:VEVENT
+UID:fd10bdde9bd08be1b4c3@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:[Co-op Live] Rod Stewart
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Final Encore\nTimes: Thu 6 May 2027 - Sat 8 May 2027\nhttps
+ ://www.cooplive.com/events/rod-stewart-xrw6
+URL:https://www.cooplive.com/events/rod-stewart-xrw6
+END:VEVENT
+BEGIN:VEVENT
+UID:841130a8565001577ef1@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[Co-op Live] Simple Minds
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Special Guest Gary Numan\nTimes: Fri 7 May 2027 Multiple times\
+ nhttps://www.cooplive.com/events/simple-minds-8w6s
+URL:https://www.cooplive.com/events/simple-minds-8w6s
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795774-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Liverpool
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795774\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:f69a104a1216a5398ea7@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:[Co-op Live] Interstellar Live
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Matinee & Evening Shows\nTimes: Sun 9 May 2027 Multiple times\n
+ https://www.cooplive.com/events/interstellar-live-nlqf
+URL:https://www.cooplive.com/events/interstellar-live-nlqf
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-women-5981805-231488@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270509T130000Z
+DTEND:20270509T150000Z
+SUMMARY:[Joie Stadium] ⚽️ Manchester City (W) - London City Lionesses (
+ W)
+LOCATION:Joie Stadium
+DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981805\nWSL
+END:VEVENT
+BEGIN:VEVENT
+UID:61365073dd49b517ec8c@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:[Co-op Live] Chase Atlantic
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Don't Look Down Tour\, with special guest Isabel LaRosa\nTimes:
+  Fri 14 May 2027 Multiple times\nhttps://www.cooplive.com/events/chase-atl
+ antic-4nn3
+URL:https://www.cooplive.com/events/chase-atlantic-4nn3
+END:VEVENT
+BEGIN:VEVENT
+UID:643737ac9849c6b43bfd@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270515T180000Z
+DTEND:20270515T210000Z
+SUMMARY:[Co-op Live] Weezer
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Gathering World Tour\nhttps://www.cooplive.com/events/weeze
+ r-5jcn
+URL:https://www.cooplive.com/events/weezer-5jcn
+END:VEVENT
+BEGIN:VEVENT
+UID:man-city-5795794-8456@fotmob.com
+DTSTAMP:20261211T130656Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:[Etihad Stadium] ⚽️ Manchester City - Aston Villa
+LOCATION:Etihad Stadium
+DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795794\nPremier League
+END:VEVENT
+BEGIN:VEVENT
+UID:543aaa5c32333d5e10c9@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270530
+SUMMARY:[Co-op Live] Tame Impala
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Special Guest Wet Leg\nTimes: Fri 28 May 2027 - Sat 29 May 2027
+ \nhttps://www.cooplive.com/events/tame-impala-r3k7
+URL:https://www.cooplive.com/events/tame-impala-r3k7
+END:VEVENT
+BEGIN:VEVENT
+UID:ef06d9b56e91ad3a6723@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[Co-op Live] The Smashing Pumpkins
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Rat in a cage tour\nTimes: Mon 31 May 2027 Multiple times\n
+ https://www.cooplive.com/events/the-smashing-pumpkins-tzmc
+URL:https://www.cooplive.com/events/the-smashing-pumpkins-tzmc
+END:VEVENT
+BEGIN:VEVENT
+UID:1edb5eb8b751bdeb4c11@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[Co-op Live] Greta Van Fleet
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Into the beginning\nTimes: Tue 1 Jun 2027 Multiple times\nhttps
+ ://www.cooplive.com/events/greta-van-fleet-14tr
+URL:https://www.cooplive.com/events/greta-van-fleet-14tr
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0832a5550b1b38b911@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:[Co-op Live] Nickelback
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Everything Under The Sun\nTimes: Wed 2 Jun 2027 Multiple times\
+ nhttps://www.cooplive.com/events/nickelback-5j5n
+URL:https://www.cooplive.com/events/nickelback-5j5n
+END:VEVENT
+BEGIN:VEVENT
+UID:02459e8fa4b6da3b891e@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:[Co-op Live] Fall Out Boy
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:A Day To Remember & Neck Deep\nTimes: Thu 3 Jun 2027 - Sun 6 Ju
+ n 2027\nhttps://www.cooplive.com/events/fall-out-boy-h9dz
+URL:https://www.cooplive.com/events/fall-out-boy-h9dz
+END:VEVENT
+BEGIN:VEVENT
+UID:f3225285e4957a4b9a5f@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270709T180000Z
+DTEND:20270709T210000Z
+SUMMARY:[Co-op Live] Scorpions
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Plus Very Special Guests Europe\nhttps://www.cooplive.com/event
+ s/scorpions-5y1n
+URL:https://www.cooplive.com/events/scorpions-5y1n
+END:VEVENT
+BEGIN:VEVENT
+UID:ff72d03d38f1b636a948@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270911T180000Z
+DTEND:20270911T210000Z
+SUMMARY:[Co-op Live] All Time Low
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Special Guests State Champs & The Starting Line\nhttps://www.co
+ oplive.com/events/all-time-low-tz6c
+URL:https://www.cooplive.com/events/all-time-low-tz6c
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9f65f575494c3f615b@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20270920T180000Z
+DTEND:20270920T210000Z
+SUMMARY:[Co-op Live] Slayyyter - wor$t man in the world tour
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Support From Pretty Sick & Sextile\nhttps://www.cooplive.com/ev
+ ents/slayyyter-wor-t-man-in-the-world-tour-8kbs
+URL:https://www.cooplive.com/events/slayyyter-wor-t-man-in-the-world-tour-8
+ kbs
+END:VEVENT
+BEGIN:VEVENT
+UID:240fddbc6da29b75d053@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:[Co-op Live] Andrea Bocelli
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Romanza World Tour\nTimes: Tue 5 Oct 2027 Multiple times\nhttps
+ ://www.cooplive.com/events/andrea-bocelli-7pq8
+URL:https://www.cooplive.com/events/andrea-bocelli-7pq8
+END:VEVENT
+BEGIN:VEVENT
+UID:d7f7ef6fb7f9a2a94564@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:[Co-op Live] MIKA
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Live in Cartoon Motion\nTimes: Tue 19 Oct 2027 Multiple times\n
+ https://www.cooplive.com/events/mika-bshd
+URL:https://www.cooplive.com/events/mika-bshd
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7dd551920751948079@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:[Co-op Live] Anna Lapwood
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:The Arena Tour\nTimes: Wed 20 Oct 2027 Multiple times\nhttps://
+ www.cooplive.com/events/anna-lapwood-tgkc
+URL:https://www.cooplive.com/events/anna-lapwood-tgkc
+END:VEVENT
+BEGIN:VEVENT
+UID:cf8e5f47857934cb83ec@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20271021T180000Z
+DTEND:20271021T210000Z
+SUMMARY:[Co-op Live] Jean-Michel Jarre
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:Oxygene & Beyond Tour\nhttps://www.cooplive.com/events/jean-mic
+ hel-jarre-z5k4
+URL:https://www.cooplive.com/events/jean-michel-jarre-z5k4
+END:VEVENT
+BEGIN:VEVENT
+UID:b5858ccfb5ce5544f255@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20271022T180000Z
+DTEND:20271022T210000Z
+SUMMARY:[Co-op Live] Deacon Blue
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:https://www.cooplive.com/events/deacon-blue-czx1
+URL:https://www.cooplive.com/events/deacon-blue-czx1
+END:VEVENT
+BEGIN:VEVENT
+UID:bca84e0fbf3c4595c3bf@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20271029T170000Z
+DTEND:20271029T200000Z
+SUMMARY:[Co-op Live] Texas
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:30 YEARS OF 'WHITE ON BLONDE'\, With support from Del Amitri\nh
+ ttps://www.cooplive.com/events/texas-rp27
+URL:https://www.cooplive.com/events/texas-rp27
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f163cd66db7df3e34c@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:[Co-op Live] Billy Ocean
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:With very special guests Heather Small and Tony Hadley\nTimes: 
+ Sat 30 Oct 2027 Multiple times\nhttps://www.cooplive.com/events/billy-ocea
+ n-13gr
+URL:https://www.cooplive.com/events/billy-ocean-13gr
+END:VEVENT
+BEGIN:VEVENT
+UID:20505f81e29a7aabf095@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:[Co-op Live] Powerwolf
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:With support from Apocalyptica and Majestica\nTimes: Tue 2 Nov 
+ 2027 Multiple times\nhttps://www.cooplive.com/events/powerwolf-lbkg
+URL:https://www.cooplive.com/events/powerwolf-lbkg
+END:VEVENT
+BEGIN:VEVENT
+UID:ed1dc566d4318a53dd69@eastlands-events
+DTSTAMP:20261211T130656Z
+DTSTART:20271127T190000Z
+DTEND:20271127T220000Z
+SUMMARY:[Co-op Live] Hits Radio 2027
+LOCATION:Co-op Live\, Etihad Campus\, Manchester
+DESCRIPTION:https://www.cooplive.com/events/hits-radio-2027-rpv7
+URL:https://www.cooplive.com/events/hits-radio-2027-rpv7
 END:VEVENT
 END:VCALENDAR
