@@ -2,34 +2,39 @@ name: Update Eastlands Events Calendar
 
 on:
   schedule:
-    - cron: '0 6 * * *' # Runs every day at 6:00 AM UTC
-  workflow_dispatch:     # Allows you to run it manually anytime
+    - cron: '17 5 * * *'   # every day at about 05:17 UTC
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:
   contents: write
+
+concurrency:
+  group: calendar-update
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v4
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 ics python-dateutil
+        run: pip install requests beautifulsoup4
 
-      - name: Run scraper script
+      - name: Build the calendar
         run: python update_calendar.py
 
-      - name: Commit and push updated calendar
+      - name: Commit updated calendar
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@https://github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add eastlands_events.ics
-          git commit -m "Update eastlands_events.ics" || exit 0
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update eastlands_events.ics"
           git push
