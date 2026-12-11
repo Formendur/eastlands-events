@@ -39,19 +39,20 @@ def add_unique_event(name, begin, location, description="", all_day=False):
         print(f"Skipping invalid event '{name}': {err}")
 
 
-# 1. MAN CITY FIXTURES ([Etihad] & [Joie] via Fixtur.es)
-football_feeds = [
+# 1. MAN CITY FIXTURES (Etihad & Joie via Fixtur.es)
+FIXTURES_BASE = "https://fixtur.es"
+football_feeds = (
     (
-        "https://fixtur.es",
+        FIXTURES_BASE + "manchester-city",
         "[Etihad]",
         "Etihad Stadium, Manchester",
     ),
     (
-        "https://fixtur.es",
+        FIXTURES_BASE + "manchester-city-women",
         "[Joie]",
         "Joie Stadium, Etihad Campus, Manchester",
     ),
-]
+)
 
 for page_url, default_tag, default_loc in football_feeds:
     try:
@@ -100,13 +101,14 @@ for page_url, default_tag, default_loc in football_feeds:
     except Exception as e:
         print(f"Football feed error for {page_url}: {e}")
 
-# 2. CO-OP LIVE ([Co-op])
-for page in:
+# 2. CO-OP LIVE (Co-op)
+COOP_BASE = "https://cooplive.com"
+for page in range(1, 4):
     try:
         page_url = (
-            "https://cooplive.com"
+            COOP_BASE + "/events"
             if page == 1
-            else f"https://cooplive.com{page}"
+            else f"{COOP_BASE}/events?p54_page={page}"
         )
         coop_resp = requests.get(page_url, headers=HEADERS, timeout=15)
         soup = BeautifulSoup(coop_resp.text, "html.parser")
@@ -116,7 +118,7 @@ for page in:
                 continue
             try:
                 data = json.loads(script.string)
-                items = data if isinstance(data, list) else [data]
+                items = data if isinstance(data, list) else (data,)
                 for item in items:
                     if isinstance(item, dict) and "Event" in str(
                         item.get("@type", "")
@@ -131,15 +133,15 @@ for page in:
                 pass
 
         for link in soup.find_all("a", href=re.compile(r"/events/[^?]+")):
-            card = link.find_parent(["li", "article", "div"])
+            card = link.find_parent(("li", "article", "div"))
             if not card:
                 continue
-            text_blocks = [
+            text_blocks = tuple(
                 t.strip() for t in card.stripped_strings if len(t.strip()) > 1
-            ]
+            )
             if len(text_blocks) >= 2:
                 title = text_blocks[0]
-                if title.lower() in ["book now", "find tickets", "more info"]:
+                if title.lower() in ("book now", "find tickets", "more info"):
                     continue
                 date_match = next(
                     (
@@ -161,8 +163,7 @@ for page in:
                             name=f"[Co-op] {title}",
                             begin=parsed_dt.strftime("%Y-%m-%d"),
                             location="Co-op Live, Manchester",
-                            description="https://cooplive.com"
-                            + link["href"],
+                            description=COOP_BASE + link["href"],
                             all_day=True,
                         )
                     except Exception:
@@ -170,15 +171,12 @@ for page in:
     except Exception as e:
         print(f"Error scraping Co-op Live page {page}: {e}")
 
-# 3. NATIONAL CYCLING CENTRE ([NCS])
+# 3. NATIONAL CYCLING CENTRE (NCS)
+NCC_URL = "https://nationalcyclingcentre.com"
 try:
-    ncc_resp = requests.get(
-        "https://nationalcyclingcentre.com",
-        headers=HEADERS,
-        timeout=15,
-    )
+    ncc_resp = requests.get(NCC_URL, headers=HEADERS, timeout=15)
     soup = BeautifulSoup(ncc_resp.text, "html.parser")
-    for heading in soup.find_all(["h1", "h2", "h3"]):
+    for heading in soup.find_all(("h1", "h2", "h3")):
         raw_text = heading.get_text(" ", strip=True)
         if re.search(r"\b202[6-9]\b", raw_text):
             parts = re.split(r"\s+-\s+|\s+–\s+", raw_text, maxsplit=1)
@@ -194,7 +192,7 @@ try:
                     name=f"[NCS] {title}",
                     begin=parsed_dt.strftime("%Y-%m-%d"),
                     location="National Cycling Centre, Manchester",
-                    description="https://nationalcyclingcentre.com",
+                    description=NCC_URL,
                     all_day=True,
                 )
             except Exception:
