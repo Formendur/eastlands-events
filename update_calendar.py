@@ -12,8 +12,10 @@ games are kept. Needs: pip install requests beautifulsoup4
 """
 
 import hashlib
+import json
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -31,6 +33,9 @@ CALENDAR_NAME = "Etihad Campus Events"
 KEEP_PAST_DAYS = 7          # keep events that finished up to this many days ago
 DEFAULT_EVENT_HOURS = 3     # length of an event when only a start time is known
 MAX_PAGES = 30              # safety limit when paging through Co-op Live
+FETCH_EVENT_PAGES = True    # visit each event page to get exact times
+PAGE_DELAY = 0.5            # seconds between event-page visits (be polite)
+COOP_START_AT_DOORS = False # True = Co-op events start at the earliest door time
 
 FOTMOB = "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/{}.ics"
 
@@ -234,6 +239,32 @@ def month_num(name):
     return MONTHS[name[:3].lower()]
 
 
+TIME_RE = re.compile(r"(?<![£$\d.:])\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?\b(?![.:]\d)", re.I)
+
+
+def find_times(text):
+    """All clock times in text: '13.00', '19:30', '7.30pm', '7pm' -> [(h, m), ...]
+    Bare numbers like '19' are ignored, as are prices like '£10.00'."""
+    out = []
+    text = re.sub(r"\b(?:12\s*)?(?:noon|midday)\b", "12:00", text, flags=re.I)
+    for m in TIME_RE.finditer(text):
+        hour, minute, ampm = m.group(1), m.group(2), m.group(3)
+        if minute is None and ampm is None:
+            continue
+        hour, minute = int(hour), int(minute or 0)
+        if ampm:
+            if hour > 12:
+                continue
+            hour = hour % 12 + (12 if ampm.lower() == "pm" else 0)
+        if hour <= 23 and minute <= 59:
+            out.append((hour, minute))
+    return out
+
+
+def at(d, hm):
+    return datetime(d.year, d.month, d.day, hm[0], hm[1], tzinfo=LONDON)
+
+
 def all_day(start_d, end_d=None):
     """All-day event; DTEND is exclusive, so add a day."""
     return start_d, (end_d or start_d) + timedelta(days=1)
@@ -320,7 +351,8 @@ def football_events(session):
 # Co-op Live
 # --------------------------------------------------------------------------
 def parse_coop_date(text):
-    """'Sat 30 Jan 2027 18:00' / 'Fri 29 Jan 2027 - Sun 31 Jan 2027' /
+    """Fallback, from the listing page only:
+    'Sat 30 Jan 2027 18:00' / 'Fri 29 Jan 2027 - Sun 31 Jan 2027' /
     'Fri 11 Dec 2026 Multiple times'  ->  (start, end, timed?)"""
     dates = re.findall(rf"(\d{{1,2}}){ORD}\s+({MONTH_RE})\.?,?\s+(\d{{4}})", text, re.I)
     if not dates:
@@ -329,59 +361,126 @@ def parse_coop_date(text):
     if len(dates) > 1:
         d1 = date(int(dates[1][2]), month_num(dates[1][1]), int(dates[1][0]))
         return (*all_day(d0, max(d0, d1)), False)
-
-    t = re.search(r"\b(\d{1,2})[:.](\d{2})\s*(am|pm)?\b", text, re.I)
-    if t:
-        hour, minute = int(t.group(1)), int(t.group(2))
-        if t.group(3):
-            hour = hour % 12 + (12 if t.group(3).lower() == "pm" else 0)
-        start = datetime(d0.year, d0.month, d0.day, hour, minute, tzinfo=LONDON)
+    times = find_times(text)
+    if times:
+        start = at(d0, times[0])
         return start, start + timedelta(hours=DEFAULT_EVENT_HOURS), True
     return (*all_day(d0), False)
 
 
+def coop_show_times(session, link):
+    """Reads an event page's structured data. Returns {date: info} with the
+    earliest show start and earliest door time for each performance date."""
+    soup = BeautifulSoup(fetch(session, link), "html.parser")
+    shows = {}
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(script.string or "")
+        except ValueError:
+            continue
+        for item in (data if isinstance(data, list) else [data]):
+            if not isinstance(item, dict) or item.get("@type") != "Event":
+                continue
+            try:
+                start = datetime.fromisoformat(item["startDate"]).astimezone(LONDON)
+            except (KeyError, ValueError, TypeError):
+                continue
+            doors = None
+            if item.get("doorTime"):
+                try:
+                    doors = datetime.fromisoformat(item["doorTime"]).astimezone(LONDON)
+                except ValueError:
+                    pass
+            status = str(item.get("eventStatus", "")).rsplit("/", 1)[-1]
+            day = shows.setdefault(start.date(), {"start": start, "doors": doors, "status": status})
+            day["start"] = min(day["start"], start)
+            if doors and (day["doors"] is None or doors < day["doors"]):
+                day["doors"] = doors
+    return shows
+
+
+STATUS_LABELS = {"EventCancelled": "CANCELLED: ", "EventPostponed": "POSTPONED: ",
+                 "EventRescheduled": "RESCHEDULED: "}
+
+
 def coop_live_events(session):
-    events, url, seen = [], COOP_LIVE_URL, set()
+    # 1. Collect every event from the listing pages
+    listings, url, seen = [], COOP_LIVE_URL, set()
     for _ in range(MAX_PAGES):
         if url in seen:
             break
         seen.add(url)
         soup = BeautifulSoup(fetch(session, url), "html.parser")
         cards = soup.select("li.eventCard")
-        if not cards and not events:
+        if not cards and not listings:
             print("  ! Co-op Live: no event cards found - the page layout may have changed")
         for card in cards:
             title_el = card.select_one("h3.title")
             date_el = card.select_one(".top-date") or card.select_one(".datetime")
             if not title_el or not date_el:
                 continue
-            title = title_el.get_text(" ", strip=True)
             sub_el = card.select_one(".subtitle")
-            subtitle = sub_el.get_text(" ", strip=True) if sub_el else ""
             link_el = card.select_one("a.desc[href]") or card.select_one("a[href*='/events/']")
-            link = urljoin(COOP_LIVE_URL, link_el["href"]) if link_el else COOP_LIVE_URL
-            date_text = date_el.get_text(" ", strip=True)
-
-            parsed = parse_coop_date(date_text)
-            if not parsed:
-                print(f"    skipped (no date understood): {title} | {date_text}")
-                continue
-            start, end, timed = parsed
-            note = "" if timed else f"\nTimes: {date_text}"
-            events.append({
-                "uid": make_uid("coop", link, start),
-                "summary": f"[{SHORT_LABELS['Co-op Live']}] {title}",
-                "start": start,
-                "end": end,
-                "location": "Co-op Live, Etihad Campus, Manchester",
-                "description": f"{subtitle}{note}\n{link}".strip(),
-                "url": link,
+            listings.append({
+                "title": title_el.get_text(" ", strip=True),
+                "subtitle": sub_el.get_text(" ", strip=True) if sub_el else "",
+                "link": urljoin(COOP_LIVE_URL, link_el["href"]) if link_el else COOP_LIVE_URL,
+                "date_text": date_el.get_text(" ", strip=True),
             })
         nxt = soup.select_one("a.next[href], a[rel='next'][href]")
         if not nxt:
             break
         url = urljoin(url, nxt["href"])
-    print(f"  Co-op Live: {len(events)} events")
+
+    # 2. Visit each event page for exact times; fall back to the listing date
+    events, timed_count = [], 0
+    label = SHORT_LABELS["Co-op Live"]
+    for item in listings:
+        shows = {}
+        if FETCH_EVENT_PAGES and item["link"] != COOP_LIVE_URL:
+            try:
+                shows = coop_show_times(session, item["link"])
+            except Exception as ex:
+                print(f"    could not read {item['link']} ({ex}) - using listing date")
+            time.sleep(PAGE_DELAY)
+
+        if shows:
+            for day, info in sorted(shows.items()):
+                start = info["doors"] if (COOP_START_AT_DOORS and info["doors"]) else info["start"]
+                lines = [item["subtitle"]]
+                if info["doors"]:
+                    lines.append(f"Doors: {info['doors']:%H:%M}")
+                lines.append(f"Show: {info['start']:%H:%M}")
+                lines.append(item["link"])
+                events.append({
+                    "uid": make_uid("coop", item["link"], day),
+                    "summary": f"[{label}] {STATUS_LABELS.get(info['status'], '')}{item['title']}",
+                    "start": start,
+                    "end": info["start"] + timedelta(hours=DEFAULT_EVENT_HOURS),
+                    "location": "Co-op Live, Etihad Campus, Manchester",
+                    "description": "\n".join(l for l in lines if l),
+                    "url": item["link"],
+                })
+                timed_count += 1
+            continue
+
+        parsed = parse_coop_date(item["date_text"])
+        if not parsed:
+            print(f"    skipped (no date understood): {item['title']} | {item['date_text']}")
+            continue
+        start, end, timed = parsed
+        note = "" if timed else f"\nTimes: {item['date_text']}"
+        events.append({
+            "uid": make_uid("coop", item["link"], start),
+            "summary": f"[{label}] {item['title']}",
+            "start": start,
+            "end": end,
+            "location": "Co-op Live, Etihad Campus, Manchester",
+            "description": f"{item['subtitle']}{note}\n{item['link']}".strip(),
+            "url": item["link"],
+        })
+        timed_count += timed
+    print(f"  Co-op Live: {len(events)} events ({timed_count} with start times)")
     return events
 
 
@@ -412,12 +511,54 @@ def parse_text_dates(text):
     return None
 
 
+WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+MONTH_ABBR = ["", "jan", "feb", "mar", "apr", "may", "jun",
+              "jul", "aug", "sep", "oct", "nov", "dec"]
+
+
+def day_times(text, days):
+    """For each date in `days`, finds times written near a mention of that date,
+    e.g. 'Day 1 - Saturday 19th December ... 13.00 - 17.00 and 18.00 - 21.45'.
+    Returns {date: (first_time, last_time)} for the days where times were found."""
+    mentions = []
+    for d in days:
+        pats = [rf"\b{d.day}{ORD}\s+(?:of\s+)?{MONTH_ABBR[d.month]}[a-z]*\b"]
+        if len(days) <= 7:
+            pats.append(rf"\b{WEEKDAYS[d.weekday()]}\b")
+        for p in pats:
+            mentions += [(m.start(), d) for m in re.finditer(p, text, re.I)]
+    mentions.sort(key=lambda x: x[0])
+
+    found = {}
+    for i, (pos, d) in enumerate(mentions):
+        stop = mentions[i + 1][0] if i + 1 < len(mentions) else len(text)
+        stop = min(stop, pos + 400)
+        found.setdefault(d, []).extend(find_times(text[pos:stop]))
+    return {d: (min(t), max(t)) for d, t in found.items() if t}
+
+
+def ncc_event_text(session, link, fallback):
+    """The full description from an event's own page, or the listing text."""
+    if not FETCH_EVENT_PAGES or link == NCC_URL:
+        return fallback
+    try:
+        soup = BeautifulSoup(fetch(session, link), "html.parser")
+        time.sleep(PAGE_DELAY)
+        body = soup.select_one(".news-article") or soup.select_one("main")
+        if body:
+            return body.get_text(" ", strip=True)
+    except Exception as ex:
+        print(f"    could not read {link} ({ex}) - using listing text")
+    return fallback
+
+
 def ncc_events(session):
     soup = BeautifulSoup(fetch(session, NCC_URL), "html.parser")
     blocks = soup.select(".news-single") or soup.select("main article")
     if not blocks:
         print("  ! National Cycling Centre: no events found - the page layout may have changed")
-    events = []
+    events, timed_count = [], 0
+    label = SHORT_LABELS["National Cycling Centre"]
     for block in blocks:
         title_el = block.find(["h2", "h3", "h4"])
         if not title_el:
@@ -428,23 +569,40 @@ def ncc_events(session):
         if not parsed:
             print(f"    skipped (no date found): {title}")
             continue
-        start, end = parsed
+        first_day, end_excl = parsed
         link_el = block.find("a", string=re.compile("find out more", re.I)) or block.find("a", href=True)
         link = urljoin(NCC_URL, link_el["href"]) if link_el else NCC_URL
         book_el = block.find("a", string=re.compile(r"^\s*book", re.I))
         # Tidy the title: drop a trailing " - Saturday 19th ... 2026"
         short = re.sub(rf"\s*[-–|:]\s*(?:[A-Za-z]+day\s+)?\d{{1,2}}{ORD}\b.*$", "", title).strip() or title
-        desc = link + (f"\nTickets: {book_el['href']}" if book_el else "")
-        events.append({
-            "uid": make_uid("ncc", link, start),
-            "summary": f"[{SHORT_LABELS['National Cycling Centre']}] {short}",
-            "start": start,
-            "end": end,
-            "location": "National Cycling Centre, Stuart Street, Manchester",
-            "description": f"{title}\n{desc}",
-            "url": link,
-        })
-    print(f"  National Cycling Centre: {len(events)} events")
+        desc = title + "\n" + link + (f"\nTickets: {book_el['href']}" if book_el else "")
+        base = {"summary": f"[{label}] {short}", "url": link, "description": desc,
+                "location": "National Cycling Centre, Stuart Street, Manchester"}
+
+        days = [first_day + timedelta(days=i) for i in range((end_excl - first_day).days)]
+        if len(days) > 14:   # long-running thing: one all-day bar, no times
+            events.append({**base, "uid": make_uid("ncc", link, first_day),
+                           "start": first_day, "end": end_excl})
+            continue
+
+        text = ncc_event_text(session, link, body)
+        per_day = day_times(text, days)
+        if not per_day:
+            general = find_times(text)
+            if general:
+                per_day = {d: (min(general), max(general)) for d in days}
+
+        for d in days:
+            uid = make_uid("ncc", link, d)
+            if d in per_day:
+                t0, t1 = per_day[d]
+                start = at(d, t0)
+                end = at(d, t1) if t1 > t0 else start + timedelta(hours=DEFAULT_EVENT_HOURS)
+                events.append({**base, "uid": uid, "start": start, "end": end})
+                timed_count += 1
+            else:
+                events.append({**base, "uid": uid, "start": d, "end": d + timedelta(days=1)})
+    print(f"  National Cycling Centre: {len(events)} event days ({timed_count} with times)")
     return events
 
 
