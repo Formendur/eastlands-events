@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:man-city-6532338-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Bradford City  (5-0)
@@ -18,7 +18,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/6532338\nEFL Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-6148618-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Austria Wien (W)  (3-0)
@@ -27,23 +27,8 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/6148618\nWomen's C
  hampions League
 END:VEVENT
 BEGIN:VEVENT
-UID:8448649ebb5bf34b427f@eastlands-events
-DTSTAMP:20261221T061700Z
-DTSTART:20261219T130000Z
-DTEND:20261219T214500Z
-SUMMARY:[NCC] Lloyds National Track Series Round 2
-LOCATION:National Cycling Centre\, Stuart Street\, Manchester
-DESCRIPTION:Lloyds National Track Series Round 2 - Saturday 19th and Sunday
-  20th December 2026\nhttps://www.nationalcyclingcentre.com/events/lloyds-n
- ational-track-series-round-3-saturday-19th-and-sunday-20th-december-2026\n
- Tickets: https://www.ticketsource.com/gll/lloyds-national-track-series/e-g
- lqzee
-URL:https://www.nationalcyclingcentre.com/events/lloyds-national-track-seri
- es-round-3-saturday-19th-and-sunday-20th-december-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:man-city-5795572-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Hull City  (2-1)
@@ -51,23 +36,8 @@ LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, ENG
 DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795572\nPremier League
 END:VEVENT
 BEGIN:VEVENT
-UID:ddb6bdb8e8a89342b86c@eastlands-events
-DTSTAMP:20261221T061700Z
-DTSTART:20261220T103000Z
-DTEND:20261220T173000Z
-SUMMARY:[NCC] Lloyds National Track Series Round 2
-LOCATION:National Cycling Centre\, Stuart Street\, Manchester
-DESCRIPTION:Lloyds National Track Series Round 2 - Saturday 19th and Sunday
-  20th December 2026\nhttps://www.nationalcyclingcentre.com/events/lloyds-n
- ational-track-series-round-3-saturday-19th-and-sunday-20th-december-2026\n
- Tickets: https://www.ticketsource.com/gll/lloyds-national-track-series/e-g
- lqzee
-URL:https://www.nationalcyclingcentre.com/events/lloyds-national-track-seri
- es-round-3-saturday-19th-and-sunday-20th-december-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:man-city-women-5981716-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20261220T120000Z
 DTEND:20261220T140000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Everton (W)  (5-1)
@@ -76,7 +46,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981716\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:b712bc907e35b4948b3d@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:[Co-op] Jack Whitehall
@@ -87,7 +57,7 @@ URL:https://www.cooplive.com/events/jack-whitehall-qyst
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795602-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270103T163000Z
 DTEND:20270103T183000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Tottenham Hotspur
@@ -96,7 +66,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795602\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981723-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270110T150000Z
 DTEND:20270110T170000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Chelsea (W)
@@ -105,7 +75,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981723\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019249-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270111T190000Z
 DTEND:20270111T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Liverpool U21
@@ -115,7 +85,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019249\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019253-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270115T190000Z
 DTEND:20270115T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Everton U21
@@ -125,7 +95,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019253\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795622-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Nottingham Forest
@@ -134,7 +104,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795622\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:a81ac8acfc2c96d5f230@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270117T153000Z
 DTEND:20270117T183000Z
 SUMMARY:[Co-op] NBA: REGULAR SEASON GAME
@@ -145,18 +115,18 @@ URL:https://www.cooplive.com/events/nba-regular-season-game-52tn
 END:VEVENT
 BEGIN:VEVENT
 UID:7d870af226fb154b1d79@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270122T193000Z
 DTEND:20270122T223000Z
 SUMMARY:[Co-op] WWE
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Friday Night Smackdown\nDoors: 18:00\nShow: 19:30\nhttps://www.
+DESCRIPTION:Friday Night Smackdown\nDoors: 17:30\nShow: 19:30\nhttps://www.
  cooplive.com/events/wwe-qg8t
 URL:https://www.cooplive.com/events/wwe-qg8t
 END:VEVENT
 BEGIN:VEVENT
 UID:a64a8b50455714906ab8@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:[Co-op] Electric Callboy
@@ -167,7 +137,7 @@ URL:https://www.cooplive.com/events/electric-callboy-tgmc
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981738-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270124T120000Z
 DTEND:20270124T140000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Charlton (W)
@@ -176,7 +146,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981738\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:f129f1886f62d3119e5c@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270124T190000Z
 DTEND:20270124T220000Z
 SUMMARY:[Co-op] Donny Osmond
@@ -187,7 +157,7 @@ URL:https://www.cooplive.com/events/donny-osmond-r487
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-6106255-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Sporting CP
@@ -197,7 +167,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/6106255\nChampions Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe4c16802e352a34296@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270129T190000Z
 DTEND:20270129T220000Z
 SUMMARY:[Co-op] A Boogie Wit Da Hoodie
@@ -208,7 +178,7 @@ URL:https://www.cooplive.com/events/a-boogie-wit-da-hoodie-9js5
 END:VEVENT
 BEGIN:VEVENT
 UID:fec5fc13ef80c30d486f@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:[Co-op] Daniel Dubois VS Joseph Parker
@@ -220,7 +190,7 @@ URL:https://www.cooplive.com/events/daniel-dubois-vs-joseph-parker-d2g9
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795642-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270131T163000Z
 DTEND:20270131T183000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Arsenal
@@ -229,7 +199,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795642\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:83023eac081d9a60f35b@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:[Co-op] A Boogie Wit Da Hoodie
@@ -240,7 +210,7 @@ URL:https://www.cooplive.com/events/a-boogie-wit-da-hoodie-9js5
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-6907212-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270201T140000Z
 DTEND:20270201T160000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Everton
@@ -249,18 +219,18 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/6907212\nEFL Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:2fbc6aa4627c6bfb66a2@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270203T190000Z
 DTEND:20270203T220000Z
 SUMMARY:[Co-op] Songs of freedom
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
 DESCRIPTION:Benefit Concert For The Women And Children Of Ukraine\nDoors: 1
- 8:30\nShow: 19:00\nhttps://www.cooplive.com/events/songs-of-freedom-qhst
+ 8:00\nShow: 19:00\nhttps://www.cooplive.com/events/songs-of-freedom-qhst
 URL:https://www.cooplive.com/events/songs-of-freedom-qhst
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-6908011-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270210T190000Z
 DTEND:20270210T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Benfica (W)
@@ -270,7 +240,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/6908011\nWomen's C
 END:VEVENT
 BEGIN:VEVENT
 UID:d62bf7e8471d8ac12da0@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270212T190000Z
 DTEND:20270212T220000Z
 SUMMARY:[Co-op] Nothing But Thieves
@@ -281,7 +251,7 @@ URL:https://www.cooplive.com/events/nothing-but-thieves-ql2t
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981763-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270214T143000Z
 DTEND:20270214T163000Z
 SUMMARY:[Etihad] ⚽️ Manchester City (W) - Manchester United (W)
@@ -290,7 +260,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981763\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019300-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270215T190000Z
 DTEND:20270215T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Middlesbrough U21
@@ -300,7 +270,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019300\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:4c96d6636d5b85a6838a@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270217T190000Z
 DTEND:20270217T220000Z
 SUMMARY:[Co-op] Charli xcx
@@ -311,7 +281,7 @@ URL:https://www.cooplive.com/events/charli-xcx-thxc
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019312-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270219T190000Z
 DTEND:20270219T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Brighton & Hove Albion U21
@@ -321,7 +291,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019312\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795672-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Newcastle United
@@ -330,7 +300,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795672\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:9fcc6038277ff1ad5022@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270227T200000Z
 DTEND:20270227T230000Z
 SUMMARY:[Co-op] The BRIT Awards 2027
@@ -341,7 +311,7 @@ URL:https://www.cooplive.com/events/the-brit-awards-2027-hmvz
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795692-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270303T200000Z
 DTEND:20270303T220000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Everton
@@ -350,7 +320,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795692\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:7bb2fa13a4bcacd76e9e@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270306T190000Z
 DTEND:20270306T220000Z
 SUMMARY:[Co-op] Dominic Fike
@@ -361,7 +331,7 @@ URL:https://www.cooplive.com/events/dominic-fike-fgcq
 END:VEVENT
 BEGIN:VEVENT
 UID:3f30ff3e235b42a42aff@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270309T190000Z
 DTEND:20270309T220000Z
 SUMMARY:[Co-op] N-DUBZ
@@ -372,7 +342,7 @@ URL:https://www.cooplive.com/events/n-dubz-ny5f
 END:VEVENT
 BEGIN:VEVENT
 UID:ffef00116aa02c0bf0c0@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270311T190000Z
 DTEND:20270311T220000Z
 SUMMARY:[Co-op] N-DUBZ
@@ -383,7 +353,7 @@ URL:https://www.cooplive.com/events/n-dubz-ny5f
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019357-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270312T190000Z
 DTEND:20270312T210000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Southampton U21
@@ -393,7 +363,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019357\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:798e51a63fe4fdddb9c5@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270312T190000Z
 DTEND:20270312T220000Z
 SUMMARY:[Co-op] Rush
@@ -404,18 +374,18 @@ URL:https://www.cooplive.com/events/rush-fjyq
 END:VEVENT
 BEGIN:VEVENT
 UID:14a13c283de5656668d0@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270313T190000Z
 DTEND:20270313T220000Z
 SUMMARY:[Co-op] Megadeth
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Hibernation Of The Nations Tour\nDoors: 18:00\nShow: 19:00\nhtt
+DESCRIPTION:Hibernation Of The Nations Tour\nDoors: 17:30\nShow: 19:00\nhtt
  ps://www.cooplive.com/events/megadeth-z9w4
 URL:https://www.cooplive.com/events/megadeth-z9w4
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981769-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270314T140000Z
 DTEND:20270314T160000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Aston Villa (W)
@@ -424,7 +394,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981769\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:da8f1731806e78ef3dcb@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270314T190000Z
 DTEND:20270314T220000Z
 SUMMARY:[Co-op] Rush
@@ -435,18 +405,18 @@ URL:https://www.cooplive.com/events/rush-fjyq
 END:VEVENT
 BEGIN:VEVENT
 UID:2031f661d41a2dd2bd60@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270319T190000Z
 DTEND:20270319T220000Z
 SUMMARY:[Co-op] Chase & Status
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:LIVE\nDoors: 18:00\nShow: 19:00\nhttps://www.cooplive.com/event
+DESCRIPTION:LIVE\nDoors: 17:30\nShow: 19:00\nhttps://www.cooplive.com/event
  s/chase-and-status-m1hx
 URL:https://www.cooplive.com/events/chase-and-status-m1hx
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795712-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270320T150000Z
 DTEND:20270320T170000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Manchester United
@@ -455,7 +425,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795712\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:923862adba2ee88a1a7c@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270326T190000Z
 DTEND:20270326T220000Z
 SUMMARY:[Co-op] Sonny Fodera
@@ -466,7 +436,7 @@ URL:https://www.cooplive.com/events/sonny-fodera-hdbz
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981778-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270327T140000Z
 DTEND:20270327T160000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - Crystal Palace (W)
@@ -475,19 +445,19 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981778\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:240e7aa8aa3f2a71fc45@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270327T190000Z
 DTEND:20270327T220000Z
 SUMMARY:[Co-op] Sub Focus
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
 DESCRIPTION:presents Circular Sound\, with support from NERO and Andromedik
- \nDoors: 18:30\nShow: 19:00\nhttps://www.cooplive.com/events/sub-focus-l6w
+ \nDoors: 17:30\nShow: 19:00\nhttps://www.cooplive.com/events/sub-focus-l6w
  g
 URL:https://www.cooplive.com/events/sub-focus-l6wg
 END:VEVENT
 BEGIN:VEVENT
 UID:4e338f672ff2e9b6f16f@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270402T180000Z
 DTEND:20270402T210000Z
 SUMMARY:[Co-op] Trivium
@@ -498,7 +468,7 @@ URL:https://www.cooplive.com/events/trivium-dsl9
 END:VEVENT
 BEGIN:VEVENT
 UID:dbfeff6975883c314c36@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270403T180000Z
 DTEND:20270403T210000Z
 SUMMARY:[Co-op] James Blunt
@@ -509,7 +479,7 @@ URL:https://www.cooplive.com/events/james-blunt-4553
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019124-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270405T180000Z
 DTEND:20270405T200000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Manchester United U21
@@ -519,7 +489,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019124\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-u21-1000019385-860800@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270409T180000Z
 DTEND:20270409T200000Z
 SUMMARY:[Joie] ⚽️ Manchester City U21 - Bournemouth U21
@@ -529,7 +499,7 @@ DESCRIPTION:Man City U21\nhttps://www.fotmob.com/match/1000019385\nPremier
 END:VEVENT
 BEGIN:VEVENT
 UID:cd752af5235ffa6c2eb5@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270416T180000Z
 DTEND:20270416T210000Z
 SUMMARY:[Co-op] Teddy Swims
@@ -540,7 +510,7 @@ URL:https://www.cooplive.com/events/teddy-swims-njnf
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795732-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Crystal Palace
@@ -549,7 +519,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795732\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:c70e019848b3c985d728@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270417T180000Z
 DTEND:20270417T210000Z
 SUMMARY:[Co-op] Teddy Swims
@@ -560,18 +530,18 @@ URL:https://www.cooplive.com/events/teddy-swims-njnf
 END:VEVENT
 BEGIN:VEVENT
 UID:99bcd19c9643d7bd7d62@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270418T180000Z
 DTEND:20270418T210000Z
 SUMMARY:[Co-op] Teddy Swims
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:THE UGLY TOUR\nDoors: 18:00\nShow: 19:00\nhttps://www.cooplive.
+DESCRIPTION:THE UGLY TOUR\nDoors: 17:30\nShow: 19:00\nhttps://www.cooplive.
  com/events/teddy-swims-njnf
 URL:https://www.cooplive.com/events/teddy-swims-njnf
 END:VEVENT
 BEGIN:VEVENT
 UID:f0c9ded5a6eb93f9d156@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270422T180000Z
 DTEND:20270422T210000Z
 SUMMARY:[Co-op] Gracie Abrams
@@ -582,7 +552,7 @@ URL:https://www.cooplive.com/events/gracie-abrams-9s75
 END:VEVENT
 BEGIN:VEVENT
 UID:dae941664f8ad2e34fa9@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270424T180000Z
 DTEND:20270424T210000Z
 SUMMARY:[Co-op] Gracie Abrams
@@ -593,7 +563,7 @@ URL:https://www.cooplive.com/events/gracie-abrams-9s75
 END:VEVENT
 BEGIN:VEVENT
 UID:dbfdb9f0dfa57d19eb9b@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270425T170000Z
 DTEND:20270425T200000Z
 SUMMARY:[Co-op] Gracie Abrams
@@ -604,7 +574,7 @@ URL:https://www.cooplive.com/events/gracie-abrams-9s75
 END:VEVENT
 BEGIN:VEVENT
 UID:1273ee4d18a2e7fd0dc1@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270429T180000Z
 DTEND:20270429T210000Z
 SUMMARY:[Co-op] Thirty Seconds To Mars
@@ -615,7 +585,7 @@ URL:https://www.cooplive.com/events/thirty-seconds-to-mars-spc2
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795753-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270501T140000Z
 DTEND:20270501T160000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Brentford
@@ -623,18 +593,19 @@ LOCATION:Etihad Stadium
 DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795753\nPremier League
 END:VEVENT
 BEGIN:VEVENT
-UID:6789144587606ac40e84@eastlands-events
-DTSTAMP:20261221T061700Z
+UID:f207d9f90a18e0eb0b77@eastlands-events
+DTSTAMP:20261222T060437Z
 DTSTART:20270502T180000Z
 DTEND:20270502T210000Z
 SUMMARY:[Co-op] John Bishop
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Let's Go!\nhttps://www.cooplive.com/events/john-bishop-ns9f
+DESCRIPTION:Let's Go!\nDoors: 18:30\nShow: 19:00\nhttps://www.cooplive.com/
+ events/john-bishop-ns9f
 URL:https://www.cooplive.com/events/john-bishop-ns9f
 END:VEVENT
 BEGIN:VEVENT
 UID:fd10bdde9bd08be1b4c3@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270506T173000Z
 DTEND:20270506T203000Z
 SUMMARY:[Co-op] Rod Stewart
@@ -645,7 +616,7 @@ URL:https://www.cooplive.com/events/rod-stewart-xrw6
 END:VEVENT
 BEGIN:VEVENT
 UID:841130a8565001577ef1@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270507T180000Z
 DTEND:20270507T210000Z
 SUMMARY:[Co-op] Simple Minds
@@ -656,7 +627,7 @@ URL:https://www.cooplive.com/events/simple-minds-8w6s
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795774-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270508T140000Z
 DTEND:20270508T160000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Liverpool
@@ -665,29 +636,29 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795774\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce3093957adebc1c53c@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270508T173000Z
 DTEND:20270508T203000Z
 SUMMARY:[Co-op] Rod Stewart
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:The Final Encore\nDoors: 18:00\nShow: 18:30\nhttps://www.coopli
+DESCRIPTION:The Final Encore\nDoors: 17:30\nShow: 18:30\nhttps://www.coopli
  ve.com/events/rod-stewart-xrw6
 URL:https://www.cooplive.com/events/rod-stewart-xrw6
 END:VEVENT
 BEGIN:VEVENT
 UID:f69a104a1216a5398ea7@eastlands-events
-DTSTAMP:20261221T061700Z
-DTSTART:20270509T125000Z
-DTEND:20270509T155000Z
+DTSTAMP:20261222T060437Z
+DTSTART:20270509T123000Z
+DTEND:20270509T153000Z
 SUMMARY:[Co-op] Interstellar Live
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Matinee & Evening Shows\nDoors: 12:30\nShow: 13:50\nhttps://www
+DESCRIPTION:Matinee & Evening Shows\nDoors: 12:30\nShow: 13:30\nhttps://www
  .cooplive.com/events/interstellar-live-nlqf
 URL:https://www.cooplive.com/events/interstellar-live-nlqf
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-women-5981805-231488@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270509T130000Z
 DTEND:20270509T150000Z
 SUMMARY:[Joie] ⚽️ Manchester City (W) - London City Lionesses (W)
@@ -696,7 +667,7 @@ DESCRIPTION:Man City Women\nhttps://www.fotmob.com/match/5981805\nWSL
 END:VEVENT
 BEGIN:VEVENT
 UID:576733212b1fb252d37d@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270514T180000Z
 DTEND:20270514T210000Z
 SUMMARY:[Co-op] Chase Atlantic
@@ -707,7 +678,7 @@ URL:https://www.cooplive.com/events/chase-atlantic-4nn3
 END:VEVENT
 BEGIN:VEVENT
 UID:643737ac9849c6b43bfd@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270515T180000Z
 DTEND:20270515T210000Z
 SUMMARY:[Co-op] Weezer
@@ -718,7 +689,7 @@ URL:https://www.cooplive.com/events/weezer-5jcn
 END:VEVENT
 BEGIN:VEVENT
 UID:man-city-5795794-8456@fotmob.com
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270523T140000Z
 DTEND:20270523T160000Z
 SUMMARY:[Etihad] ⚽️ Manchester City - Aston Villa
@@ -727,7 +698,7 @@ DESCRIPTION:Man City\nhttps://www.fotmob.com/match/5795794\nPremier League
 END:VEVENT
 BEGIN:VEVENT
 UID:543aaa5c32333d5e10c9@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270530
 SUMMARY:[Co-op] Tame Impala
@@ -738,19 +709,19 @@ DESCRIPTION:Special Guest Wet Leg\nTimes: Fri 28 May 2027 - Sat 29 May 2027
 URL:https://www.cooplive.com/events/tame-impala-r3k7
 END:VEVENT
 BEGIN:VEVENT
-UID:ef06d9b56e91ad3a6723@eastlands-events
-DTSTAMP:20261221T061700Z
+UID:f2e4fae56aa8b3c422f7@eastlands-events
+DTSTAMP:20261222T060437Z
 DTSTART:20270531T180000Z
 DTEND:20270531T210000Z
 SUMMARY:[Co-op] The Smashing Pumpkins
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:The Rat in a cage tour\nDoors: 17:30\nShow: 19:00\nhttps://www.
- cooplive.com/events/the-smashing-pumpkins-tzmc
+DESCRIPTION:The Rat in a cage tour\nhttps://www.cooplive.com/events/the-sma
+ shing-pumpkins-tzmc
 URL:https://www.cooplive.com/events/the-smashing-pumpkins-tzmc
 END:VEVENT
 BEGIN:VEVENT
 UID:5698e37893e26765419b@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270601T170000Z
 DTEND:20270601T200000Z
 SUMMARY:[Co-op] Greta Van Fleet
@@ -760,19 +731,19 @@ DESCRIPTION:Into the beginning\nhttps://www.cooplive.com/events/greta-van-f
 URL:https://www.cooplive.com/events/greta-van-fleet-14tr
 END:VEVENT
 BEGIN:VEVENT
-UID:4b0832a5550b1b38b911@eastlands-events
-DTSTAMP:20261221T061700Z
+UID:94a37fea368126d48e0c@eastlands-events
+DTSTAMP:20261222T060437Z
 DTSTART:20270602T180000Z
 DTEND:20270602T210000Z
 SUMMARY:[Co-op] Nickelback
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Everything Under The Sun\nDoors: 17:30\nShow: 19:00\nhttps://ww
- w.cooplive.com/events/nickelback-5j5n
+DESCRIPTION:Everything Under The Sun\nhttps://www.cooplive.com/events/nicke
+ lback-5j5n
 URL:https://www.cooplive.com/events/nickelback-5j5n
 END:VEVENT
 BEGIN:VEVENT
 UID:02459e8fa4b6da3b891e@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270607
 SUMMARY:[Co-op] Fall Out Boy
@@ -783,7 +754,7 @@ URL:https://www.cooplive.com/events/fall-out-boy-h9dz
 END:VEVENT
 BEGIN:VEVENT
 UID:f3225285e4957a4b9a5f@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270709T180000Z
 DTEND:20270709T210000Z
 SUMMARY:[Co-op] Scorpions
@@ -793,19 +764,19 @@ DESCRIPTION:Plus Very Special Guests Europe\nhttps://www.cooplive.com/event
 URL:https://www.cooplive.com/events/scorpions-5y1n
 END:VEVENT
 BEGIN:VEVENT
-UID:8fd51fb08ad52b9fe80a@eastlands-events
-DTSTAMP:20261221T061700Z
+UID:ff72d03d38f1b636a948@eastlands-events
+DTSTAMP:20261222T060437Z
 DTSTART:20270911T180000Z
 DTEND:20270911T210000Z
 SUMMARY:[Co-op] All Time Low
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Special Guests State Champs & The Starting Line\nDoors: 18:00\n
- Show: 19:00\nhttps://www.cooplive.com/events/all-time-low-tz6c
+DESCRIPTION:Special Guests State Champs & The Starting Line\nhttps://www.co
+ oplive.com/events/all-time-low-tz6c
 URL:https://www.cooplive.com/events/all-time-low-tz6c
 END:VEVENT
 BEGIN:VEVENT
 UID:ce9f65f575494c3f615b@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20270920T180000Z
 DTEND:20270920T210000Z
 SUMMARY:[Co-op] Slayyyter - wor$t man in the world tour
@@ -817,7 +788,7 @@ URL:https://www.cooplive.com/events/slayyyter-wor-t-man-in-the-world-tour-8
 END:VEVENT
 BEGIN:VEVENT
 UID:cfe106c33fafc2121e60@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271005T180000Z
 DTEND:20271005T210000Z
 SUMMARY:[Co-op] Andrea Bocelli
@@ -828,7 +799,7 @@ URL:https://www.cooplive.com/events/andrea-bocelli-7pq8
 END:VEVENT
 BEGIN:VEVENT
 UID:3d3fd33477f8ce30841c@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271019T180000Z
 DTEND:20271019T210000Z
 SUMMARY:[Co-op] MIKA
@@ -839,7 +810,7 @@ URL:https://www.cooplive.com/events/mika-bshd
 END:VEVENT
 BEGIN:VEVENT
 UID:212d6e9f3e2c75c133eb@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271020T180000Z
 DTEND:20271020T210000Z
 SUMMARY:[Co-op] Anna Lapwood
@@ -850,7 +821,7 @@ URL:https://www.cooplive.com/events/anna-lapwood-tgkc
 END:VEVENT
 BEGIN:VEVENT
 UID:cf8e5f47857934cb83ec@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271021T180000Z
 DTEND:20271021T210000Z
 SUMMARY:[Co-op] Jean-Michel Jarre
@@ -860,19 +831,18 @@ DESCRIPTION:Oxygene & Beyond Tour\nhttps://www.cooplive.com/events/jean-mic
 URL:https://www.cooplive.com/events/jean-michel-jarre-z5k4
 END:VEVENT
 BEGIN:VEVENT
-UID:78dfc568a164812b5621@eastlands-events
-DTSTAMP:20261221T061700Z
+UID:b5858ccfb5ce5544f255@eastlands-events
+DTSTAMP:20261222T060437Z
 DTSTART:20271022T180000Z
 DTEND:20271022T210000Z
 SUMMARY:[Co-op] Deacon Blue
 LOCATION:Co-op Live\, Etihad Campus\, Manchester
-DESCRIPTION:Doors: 18:00\nShow: 19:00\nhttps://www.cooplive.com/events/deac
- on-blue-czx1
+DESCRIPTION:https://www.cooplive.com/events/deacon-blue-czx1
 URL:https://www.cooplive.com/events/deacon-blue-czx1
 END:VEVENT
 BEGIN:VEVENT
 UID:bca84e0fbf3c4595c3bf@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271029T170000Z
 DTEND:20271029T200000Z
 SUMMARY:[Co-op] Texas
@@ -883,7 +853,7 @@ URL:https://www.cooplive.com/events/texas-rp27
 END:VEVENT
 BEGIN:VEVENT
 UID:1d70712eab2fe245fdea@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271030T180000Z
 DTEND:20271030T210000Z
 SUMMARY:[Co-op] Billy Ocean
@@ -894,7 +864,7 @@ URL:https://www.cooplive.com/events/billy-ocean-13gr
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a00039b098914b68ea@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271102T173000Z
 DTEND:20271102T203000Z
 SUMMARY:[Co-op] Powerwolf
@@ -905,7 +875,7 @@ URL:https://www.cooplive.com/events/powerwolf-lbkg
 END:VEVENT
 BEGIN:VEVENT
 UID:ed1dc566d4318a53dd69@eastlands-events
-DTSTAMP:20261221T061700Z
+DTSTAMP:20261222T060437Z
 DTSTART:20271127T190000Z
 DTEND:20271127T220000Z
 SUMMARY:[Co-op] Hits Radio 2027
